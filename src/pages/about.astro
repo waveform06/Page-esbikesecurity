@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+---
+<Base title="About us" description="Who runs ebikesecurity.co.uk and how we choose the products we recommend.">
+  <div class="article prose">
+    <p class="crumbs"><a href="/">Home</a> › About</p>
+    <h1>About {SITE.name}</h1>
+    <p>
+      {SITE.name} is an independent UK site about one thing: stopping e-bikes and e-scooters from being stolen. And if
+      the worst happens, helping you get them back or get paid out.
+    </p>
+    <h2>What we do</h2>
+    <ul>
+      <li><strong>Top picks:</strong> shortlists of locks, anchors, trackers, marking kits and insurers for UK riders.</li>
+      <li><strong>Buying guides:</strong> plain-English explanations of the options, their pros and cons, and what to check before you buy.</li>
+    </ul>
+    <h2>How we choose</h2>
+    <p>
+      We don't run our own lab tests. We shortlist products using independent security ratings (mainly Sold Secure in the UK
+      and ART in the Netherlands) and cross-check published lab and angle-grinder tests from leading cycling publications,
+      along with weight, practicality and price. Prices change often, so always check the retailer before you buy.
+    </p>
+    <h2>How we make money</h2>
+    <p>
+      Some links on this site are affiliate links. If you buy through them, we may earn a commission at no extra cost to you.
+      It never affects our recommendations. See our <a href="/affiliate-disclosure/">affiliate disclosure</a>.
+    </p>
+    <h2>Contact</h2>
+    <p>Spotted an error or a price that's changed? Email <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.</p>
+  </div>
+</Base>

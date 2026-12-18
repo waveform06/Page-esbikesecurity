@@ -1,0 +1,50 @@
+{
+  "_readme": "Every 'buy' button on the site points to /go/<key>/, which redirects to the url below. When an affiliate programme approves you, paste your tracked link into 'url' and set 'affiliate' to true. Placeholder URLs go to the brand's site or an Amazon UK search.",
+
+  "litelok-x1":              { "label": "Litelok X1",                         "merchant": "Litelok",   "affiliate": false, "url": "https://litelok.com/" },
+  "litelok-x3":              { "label": "Litelok X3",                         "merchant": "Litelok",   "affiliate": false, "url": "https://litelok.com/" },
+  "abus-granit-xplus-540":   { "label": "Abus Granit XPlus 540",              "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Abus+Granit+XPlus+540" },
+  "kryptonite-fahgettaboudit-mini": { "label": "Kryptonite New York Fahgettaboudit Mini", "merchant": "Amazon", "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Kryptonite+New+York+Fahgettaboudit+Mini" },
+  "kryptonite-new-york-diamond": { "label": "Kryptonite New York Diamond",    "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Kryptonite+New+York+Diamond" },
+  "hiplok-d1000":            { "label": "Hiplok D1000",                       "merchant": "Hiplok",    "affiliate": false, "url": "https://hiplok.com/" },
+  "hiplok-dxxl":             { "label": "Hiplok DXXL",                        "merchant": "Hiplok",    "affiliate": false, "url": "https://hiplok.com/" },
+  "hiplok-gold-chain":       { "label": "Hiplok Gold wearable chain",         "merchant": "Hiplok",    "affiliate": false, "url": "https://hiplok.com/" },
+  "onguard-pitbull-8003":    { "label": "OnGuard Pitbull 8003",               "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=OnGuard+Pitbull+8003" },
+  "abus-bordo-granit-6500k": { "label": "Abus Bordo Granit 6500K",            "merchant": "Halfords",  "affiliate": false, "url": "https://www.halfords.com/" },
+
+  "axa-defender":            { "label": "AXA Defender frame lock",            "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=AXA+Defender+frame+lock" },
+  "abus-6950m-frame-lock":   { "label": "Abus 6950M XPlus AM frame lock",     "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Abus+6950M+frame+lock" },
+  "abus-ultra-410":          { "label": "Abus Ultra 410",                     "merchant": "Tredz",     "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Abus+Ultra+410" },
+  "abus-steel-o-chain-8807k":{ "label": "Abus Steel-O-Chain 8807K",           "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Abus+Steel-O-Chain+8807K" },
+  "abus-bordo-lite-6050":    { "label": "Abus Bordo Lite 6050",               "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Abus+Bordo+Lite+6050" },
+  "abus-iven":               { "label": "Abus Iven chain",                    "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Abus+Iven+chain" },
+
+  "pragmasis-beefy-bridge":  { "label": "Pragmasis Beefy Bridge",             "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Pragmasis+Beefy+Bridge" },
+  "squire-everest-ga7":      { "label": "Squire Everest GA7",                 "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Squire+Everest+GA7" },
+  "oxford-anchorforce":      { "label": "Oxford AnchorForce",                 "merchant": "Halfords",  "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Oxford+AnchorForce" },
+  "oxford-beast-anchor":     { "label": "Oxford Beast ground anchor",         "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Oxford+Beast+ground+anchor" },
+  "abus-wba-100":            { "label": "Abus WBA 100 Granit",                "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Abus+WBA+100" },
+  "oxford-anchor-10":        { "label": "Oxford Anchor 10",                   "merchant": "Halfords",  "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Oxford+Anchor+10" },
+  "kryptonite-fahgettaboudit-chain": { "label": "Kryptonite Fahgettaboudit Chain 1415", "merchant": "Amazon", "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Kryptonite+Fahgettaboudit+chain+1415" },
+  "asgard-annexe-plus-e":    { "label": "Asgard Annexe Plus E",               "merchant": "Asgard",    "affiliate": false, "url": "https://www.asgardsss.co.uk/" },
+
+  "knog-scout":              { "label": "Knog Scout",                         "merchant": "Knog",      "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Knog+Scout" },
+  "invoxia-bike-tracker":    { "label": "Invoxia Bike Tracker",               "merchant": "Invoxia",   "affiliate": false, "url": "https://www.invoxia.com/en-GB/product/bike-tracker" },
+  "invoxia-pro-max":         { "label": "Invoxia GPS Tracker Pro Max",        "merchant": "Invoxia",   "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Invoxia+GPS+Tracker+Pro+Max" },
+  "powunity-biketrax":       { "label": "PowUnity BikeTrax",                  "merchant": "PowUnity",  "affiliate": false, "url": "https://www.amazon.co.uk/s?k=PowUnity+BikeTrax" },
+  "bosch-connectmodule":     { "label": "Bosch ConnectModule",                "merchant": "Bosch dealer", "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Bosch+ConnectModule" },
+  "bikefinder-gen2":         { "label": "BikeFinder Gen2",                    "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=BikeFinder+Gen2" },
+  "paj-led-bicycle-finder":  { "label": "PAJ LED Bicycle Finder 4G",          "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=PAJ+LED+Bicycle+Finder+4G" },
+  "apple-airtag":            { "label": "Apple AirTag",                       "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Apple+AirTag" },
+
+  "bikeregister-permanent":  { "label": "BikeRegister Permanent Marking Kit", "merchant": "Halfords",  "affiliate": false, "url": "https://www.bikeregister.com/" },
+  "bikeregister-uv-covert":  { "label": "BikeRegister UV Covert Kit",         "merchant": "Ribble",    "affiliate": false, "url": "https://www.ribblecycles.co.uk/bike-register-uv-covert-kit" },
+  "bikeregister-membership-plus": { "label": "BikeRegister Membership Plus Kit", "merchant": "Halfords", "affiliate": false, "url": "https://www.bikeregister.com/" },
+  "datatag-cycle":           { "label": "Datatag Cycle system",               "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Datatag+cycle+marking" },
+
+  "laka":                    { "label": "Laka",                               "merchant": "Laka",      "affiliate": false, "url": "https://laka.co/gb" },
+  "bikmo":                   { "label": "Bikmo",                              "merchant": "Bikmo",     "affiliate": false, "url": "https://www.bikmo.com/" },
+  "cycleplan":               { "label": "Cycleplan",                          "merchant": "Cycleplan", "affiliate": false, "url": "https://www.cycleplan.co.uk/" },
+  "yellow-jersey":           { "label": "Yellow Jersey",                      "merchant": "Yellow Jersey", "affiliate": false, "url": "https://www.yellowjersey.co.uk/" },
+  "cycleguard":              { "label": "Cycleguard",                         "merchant": "Cycleguard", "affiliate": false, "url": "https://www.cycleguard.co.uk/" }
+}

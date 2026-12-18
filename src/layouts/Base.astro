@@ -1,0 +1,90 @@
+---
+import '../styles/global.css';
+import { SITE, TOPICS } from '../data/site';
+
+interface Props {
+  title: string;
+  description: string;
+  noindex?: boolean;
+}
+
+const { title, description, noindex = false } = Astro.props;
+const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const year = new Date().getFullYear();
+---
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content="en_GB" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/" aria-label={`${SITE.name} home`}>
+          <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16 2 4 6v9c0 7.2 5 13.3 12 15 7-1.7 12-7.8 12-15V6L16 2z" fill="var(--brand)" />
+            <path d="M17.5 8 11 17.5h4.5L14 24l7-10h-4.6L17.5 8z" fill="#fff" />
+          </svg>
+          <span>ebike<strong>security</strong>.co.uk</span>
+        </a>
+        <nav aria-label="Main">
+          <ul class="nav">
+            {TOPICS.map((t) => (
+              <li><a href={t.best} aria-current={Astro.url.pathname.startsWith(t.best) ? 'page' : undefined}>{t.label}</a></li>
+            ))}
+            <li><a href="/how-to-choose/">Buying guides</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <p class="footer-brand">{SITE.name}</p>
+          <p>{SITE.tagline}.</p>
+          <p class="small">
+            We may earn a commission when you buy through links on this site, at no extra cost to you.
+            <a href="/affiliate-disclosure/">How we make money</a>.
+          </p>
+        </div>
+        <div>
+          <p class="footer-head">Best of</p>
+          <ul>{TOPICS.map((t) => <li><a href={t.best}>{t.label}</a></li>)}</ul>
+        </div>
+        <div>
+          <p class="footer-head">How to choose</p>
+          <ul>{TOPICS.map((t) => <li><a href={t.guide}>{t.label}</a></li>)}</ul>
+        </div>
+        <div>
+          <p class="footer-head">About</p>
+          <ul>
+            <li><a href="/about/">About us</a></li>
+            <li><a href="/affiliate-disclosure/">Affiliate disclosure</a></li>
+            <li><a href="/privacy/">Privacy &amp; cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="wrap small copyright">© {year} {SITE.name}. Information only, not financial advice.</div>
+    </footer>
+  </body>
+</html>

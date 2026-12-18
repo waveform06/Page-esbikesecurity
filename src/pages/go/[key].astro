@@ -1,0 +1,27 @@
+---
+// Outbound link redirect: /go/<key>/ -> the URL in src/data/links.json.
+// Keeping every outbound link in one file means affiliate links can be
+// swapped in without touching the articles.
+import links from '../../data/links.json';
+
+export function getStaticPaths() {
+  return Object.entries(links)
+    .filter(([key]) => !key.startsWith('_'))
+    .map(([key, link]) => ({ params: { key }, props: { link } }));
+}
+
+const { link } = Astro.props as { link: { label: string; url: string } };
+---
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta http-equiv="refresh" content={`0; url=${link.url}`} />
+    <link rel="canonical" href={link.url} />
+    <title>Redirecting to {link.label}…</title>
+  </head>
+  <body>
+    <p>Taking you to <a href={link.url} rel="sponsored nofollow">{link.label}</a>…</p>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { TOPICS } from '../data/site';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles');
+  return articles.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const d = entry.data;
+const topic = TOPICS.find((t) => t.key === d.topic)!;
+const isBest = d.kind === 'best';
+const updated = d.updated.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+---
+<Base title={d.title} description={d.description}>
+  <article class="article">
+    <p class="crumbs">
+      <a href="/">Home</a>{' › '}
+      {isBest ? <a href="/best/">Best of</a> : <a href="/how-to-choose/">Buying guides</a>}{' › '}
+      {topic.label}
+    </p>
+    <h1>{d.title}</h1>
+    <p class="meta">Last updated {updated}</p>
+
+    {isBest && (
+      <div class="notice">
+        <p>
+          <strong>Affiliate disclosure:</strong> we may earn a commission if you buy through links on this page,
+          at no extra cost to you. It never affects which products we recommend.{' '}
+          <a href="/affiliate-disclosure/">Read more</a>.
+        </p>
+      </div>
+    )}
+    {d.financial && (
+      <div class="notice">
+        <p>
+          This page is general information, not financial advice. We are not authorised by the FCA to give advice
+          on insurance. Always read the policy documents before you buy.
+        </p>
+      </div>
+    )}
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    <aside class="pair">
+      {isBest ? (
+        <p>Not sure what you need? Read <a href={topic.guide}>how to choose: {topic.label.toLowerCase()}</a> first.</p>
+      ) : (
+        <p>Ready to buy? See our <a href={topic.best}>top picks for {topic.label.toLowerCase()}</a>.</p>
+      )}
+    </aside>
+  </article>
+</Base>

@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+---
+<Base title="Affiliate disclosure" description="How ebikesecurity.co.uk makes money through affiliate links, and how we keep recommendations independent.">
+  <div class="article prose">
+    <p class="crumbs"><a href="/">Home</a> › Affiliate disclosure</p>
+    <h1>Affiliate disclosure</h1>
+    <p>
+      {SITE.name} is free to read. We pay for it through <strong>affiliate links</strong>. When you click one of our "check price"
+      or "get a quote" links and then buy something or take out a policy, the retailer or provider may pay us a commission.
+    </p>
+    <h2>What this means for you</h2>
+    <ul>
+      <li><strong>You don't pay more.</strong> The price is the same whether or not you use our link.</li>
+      <li><strong>Affiliate links are marked.</strong> Buy buttons on our product pages are affiliate links, and every page that contains them carries a disclosure.</li>
+      <li><strong>Commission never decides our picks.</strong> We choose products on security ratings, published testing and practicality. We include products we earn nothing from, and we recommend free options (such as free bike registration) where they're the right answer.</li>
+      <li><strong>Nobody pays for placement.</strong> We don't accept payment to include or rank a product.</li>
+    </ul>
+    <h2>Who we work with</h2>
+    <p>
+      We may join affiliate programmes run by retailers, brands and insurers, either directly or through affiliate networks
+      such as Awin, Webgains, Impact and Amazon Associates. As an Amazon Associate, we earn from qualifying purchases.
+    </p>
+    <h2>Insurance</h2>
+    <p>
+      Our insurance pages are general information, not financial advice, and we're not authorised by the Financial Conduct
+      Authority to give advice. Always read the policy documents and check that the cover suits you before you buy.
+    </p>
+    <p>Questions? Email <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.</p>
+  </div>
+</Base>

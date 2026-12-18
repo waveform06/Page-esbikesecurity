@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, TOPICS } from '../data/site';
+---
+<Base title={SITE.name} description="Independent UK advice on e-bike security: the best Sold Secure locks, ground anchors, GPS trackers, marking kits and e-bike insurance, plus how to choose.">
+  <section class="hero">
+    <div class="wrap">
+      <h1>Keep your e-bike where you left it</h1>
+      <p>
+        E-bikes are worth more than ordinary bikes, and organised thieves know it. We help UK riders build layered
+        security that actually works: the right lock, a solid anchor at home, a tracker, marking and insurance.
+      </p>
+      <a class="btn" href="/best/e-bike-locks/">See the best e-bike locks</a>
+      <a class="btn ghost" href="/how-to-choose/">Read the buying guides</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Security, layer by layer</h2>
+      <div class="cards">
+        {TOPICS.map((t) => (
+          <div class="card">
+            <h3>{t.label}</h3>
+            <p>{t.blurb}</p>
+            <div class="links">
+              <a href={t.best}>Top picks →</a>
+              <a href={t.guide}>How to choose →</a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2 style="margin-top:0">The five-minute e-bike security plan</h2>
+      <ol class="steps">
+        <li><strong>Lock it properly.</strong> A Sold Secure Diamond lock through the frame and onto something that can't move.</li>
+        <li><strong>Add a second lock.</strong> A different type, so thieves need two tools and twice the time.</li>
+        <li><strong>Secure it at home.</strong> A ground or wall anchor fixed into solid concrete or masonry.</li>
+        <li><strong>Make it traceable.</strong> A hidden tracker plus police-recognised marking and registration.</li>
+        <li><strong>Insure it.</strong> Specialist cover, and check the policy's lock and storage rules.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Riding an e-scooter?</h2>
+      <p>
+        Most of the advice on this site applies to e-scooters too. Look out for the e-scooter notes on each page. Bear in
+        mind that privately owned e-scooters can currently only be ridden legally on private land in the UK.
+      </p>
+      <h2>How we choose products</h2>
+      <p>
+        We shortlist products using independent ratings, mainly <a href="https://soldsecure.com/" rel="noopener" target="_blank">Sold Secure</a>,
+        the UK standard insurers look for, and published lab tests. We don't accept payment for placement.
+        We may earn a commission if you buy through our links. <a href="/affiliate-disclosure/">Here's how that works</a>.
+      </p>
+    </div>
+  </section>
+</Base>

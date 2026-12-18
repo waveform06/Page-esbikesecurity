@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site';
+---
+<Base title="Privacy and cookies" description="How ebikesecurity.co.uk handles personal data and cookies.">
+  <div class="article prose">
+    <p class="crumbs"><a href="/">Home</a> › Privacy &amp; cookies</p>
+    <h1>Privacy and cookies</h1>
+    <p class="small">Last updated December 2026</p>
+    <p>
+      This policy explains what personal data {SITE.name} collects and how it is used. We aim to collect as little as possible.
+    </p>
+    <h2>What this site collects</h2>
+    <ul>
+      <li><strong>No accounts, forms or comments.</strong> You can read everything without giving us any personal details.</li>
+      <li><strong>No cookies set by us.</strong> This site doesn't currently set its own cookies, and it doesn't use advertising or analytics cookies.</li>
+      <li><strong>Hosting logs.</strong> Our hosting provider may keep standard server logs (such as IP address, browser type and pages requested) for security and to keep the site running.</li>
+      <li><strong>Email.</strong> If you email us, we use your email address and message only to reply, and we delete them when they're no longer needed.</li>
+    </ul>
+    <h2>Affiliate links and third-party sites</h2>
+    <p>
+      When you click an affiliate link, you leave this site. The retailer, insurer or affiliate network may then set its own
+      cookies to record that you came from us. This is how commission is tracked. Their own privacy and cookie policies apply.
+    </p>
+    <h2>Your rights</h2>
+    <p>
+      Under UK data protection law (UK GDPR) you have the right to access, correct or delete personal data we hold about you,
+      and to complain to the Information Commissioner's Office (<a href="https://ico.org.uk/" rel="noopener" target="_blank">ico.org.uk</a>).
+      To make a request, email <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.
+    </p>
+    <h2>Changes</h2>
+    <p>
+      If we add analytics or any other cookies in future, we'll update this page and ask for your consent where the law
+      requires it.
+    </p>
+  </div>
+</Base>
