@@ -17,9 +17,11 @@ const isBest = d.kind === 'best';
 const updated = d.updated.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
 // Pages whose picks depend on Sold Secure ratings get the ratings key.
 const showKey = ['locks', 'second-locks', 'home-security'].includes(d.topic);
+// 16% topic hue over paper, computed at build time (same result as color-mix, works on older Safari)
+const wash = (h: string) => '#' + [1, 3, 5].map(i => Math.round(parseInt(h.slice(i, i + 2), 16) * 0.16 + parseInt('F5F3EE'.slice(i - 1, i + 1), 16) * 0.84).toString(16).padStart(2, '0')).join('');
 ---
 <Base title={d.title} description={d.description}>
-  <header class="topic-head" style={`--hue:${topic.hue}`}>
+  <header class="topic-head" style={`--hue:${topic.hue};--wash:${wash(topic.hue)}`}>
     <div class="topic-head-inner">
       <nav class="crumbs" aria-label="Breadcrumb">
         <a href="/">Home</a><span aria-hidden="true"> › </span>

@@ -14,5 +14,8 @@
     "@fontsource/barlow": "^5.3.1",
     "@fontsource/barlow-condensed": "^5.3.1",
     "astro": "^7.5.2"
+  },
+  "devDependencies": {
+    "html-validate": "^11.29.0"
   }
 }

@@ -41,7 +41,7 @@ p { margin: 0 0 1em; }
 .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 20px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip { position: absolute; left: -999px; }
-.skip:focus { left: 10px; top: 10px; background: #fff; color: var(--ink); padding: 12px 16px; z-index: 20; }
+.skip:focus { left: 10px; top: 10px; background: #fff; color: var(--ink); padding: 12px 16px; min-height: 44px; display: inline-flex; align-items: center; z-index: 20; }
 
 /* Focus: one visible ring everywhere (WCAG 2.4.7 / 2.4.11) */
 :focus-visible { outline: 3px solid var(--focus-light); outline-offset: 3px; border-radius: 4px; }
@@ -117,7 +117,7 @@ p { margin: 0 0 1em; }
 .two-col a { font-weight: 600; }
 
 /* ---------- Article pages ---------- */
-.topic-head { background: color-mix(in srgb, var(--hue) 16%, var(--paper)); border-bottom: 6px solid var(--hue); }
+.topic-head { background: var(--wash, var(--paper)); border-bottom: 6px solid var(--hue); }
 .topic-head-inner { max-width: calc(var(--read) + 40px); margin: 0 auto; padding: 8px 20px 20px; }
 .crumbs { display: flex; flex-wrap: wrap; align-items: center; font-size: 0.95rem; color: var(--muted); }
 .crumbs a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; color: var(--muted); }
