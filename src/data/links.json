@@ -1,7 +1,7 @@
 {
   "_readme": "Every 'buy' button on the site points to /go/<key>/, which redirects to the url below. When an affiliate programme approves you, paste your tracked link into 'url' and set 'affiliate' to true. Placeholder URLs go to the brand's site or an Amazon UK search.",
 
-  "litelok-x1":              { "label": "Litelok X1",                         "merchant": "Litelok",   "affiliate": false, "url": "https://www.litelok.com/products/litelok-x1/" },
+  "litelok-x1":              { "label": "Litelok X1",                         "merchant": "Litelok",   "affiliate": true, "url": "https://www.litelok.com/products/litelok-x1/" },
   "litelok-x3":              { "label": "Litelok X3",                         "merchant": "Litelok",   "affiliate": false, "url": "https://www.litelok.com/products/litelok-x3/" },
   "abus-granit-xplus-540":   { "label": "Abus Granit XPlus 540",              "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/ABUS-Shackle-security-shackle-protection/dp/B00H3TL52S/" },
   "kryptonite-fahgettaboudit-mini": { "label": "Kryptonite New York Fahgettaboudit Mini", "merchant": "Amazon", "affiliate": false, "url": "https://www.amazon.co.uk/Kryptonite-New-York-FAHGETTABOUDIT-Lock/dp/B06XCMWW9H/" },
