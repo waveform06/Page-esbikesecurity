@@ -1,14 +1,14 @@
 {
   "_readme": "Every 'buy' button on the site points to /go/<key>/, which redirects to the url below. When an affiliate programme approves you, paste your tracked link into 'url' and set 'affiliate' to true. Placeholder URLs go to the brand's site or an Amazon UK search.",
 
-  "litelok-x1":              { "label": "Litelok X1",                         "merchant": "Litelok",   "affiliate": false, "url": "https://litelok.com/" },
-  "litelok-x3":              { "label": "Litelok X3",                         "merchant": "Litelok",   "affiliate": false, "url": "https://litelok.com/" },
-  "abus-granit-xplus-540":   { "label": "Abus Granit XPlus 540",              "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Abus+Granit+XPlus+540" },
-  "kryptonite-fahgettaboudit-mini": { "label": "Kryptonite New York Fahgettaboudit Mini", "merchant": "Amazon", "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Kryptonite+New+York+Fahgettaboudit+Mini" },
-  "kryptonite-new-york-diamond": { "label": "Kryptonite New York Diamond",    "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=Kryptonite+New+York+Diamond" },
-  "hiplok-d1000":            { "label": "Hiplok D1000",                       "merchant": "Hiplok",    "affiliate": false, "url": "https://hiplok.com/" },
-  "hiplok-dxxl":             { "label": "Hiplok DXXL",                        "merchant": "Hiplok",    "affiliate": false, "url": "https://hiplok.com/" },
-  "hiplok-gold-chain":       { "label": "Hiplok Gold wearable chain",         "merchant": "Hiplok",    "affiliate": false, "url": "https://hiplok.com/" },
+  "litelok-x1":              { "label": "Litelok X1",                         "merchant": "Litelok",   "affiliate": false, "url": "https://www.litelok.com/products/litelok-x1/" },
+  "litelok-x3":              { "label": "Litelok X3",                         "merchant": "Litelok",   "affiliate": false, "url": "https://www.litelok.com/products/litelok-x3/" },
+  "abus-granit-xplus-540":   { "label": "Abus Granit XPlus 540",              "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/ABUS-Shackle-security-shackle-protection/dp/B00H3TL52S/" },
+  "kryptonite-fahgettaboudit-mini": { "label": "Kryptonite New York Fahgettaboudit Mini", "merchant": "Amazon", "affiliate": false, "url": "https://www.amazon.co.uk/Kryptonite-New-York-FAHGETTABOUDIT-Lock/dp/B06XCMWW9H/" },
+  "kryptonite-new-york-diamond": { "label": "Kryptonite New York Diamond",    "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/Diamond-Grinder-Resistant-U-Lock-Secure/dp/B0DQVJLGM2/ " },
+  "hiplok-d1000":            { "label": "Hiplok D1000",                       "merchant": "Hiplok",    "affiliate": false, "url": "https://hiplok.com/products/hiplok-d1000/" },
+  "hiplok-dxxl":             { "label": "Hiplok DXXL",                        "merchant": "Hiplok",    "affiliate": false, "url": "https://hiplok.com/products/hiplok-dxxl/" },
+  "hiplok-gold-chain":       { "label": "Hiplok Gold wearable chain",         "merchant": "Hiplok",    "affiliate": false, "url": "https://hiplok.com/products/hiplok-gold/" },
   "onguard-pitbull-8003":    { "label": "OnGuard Pitbull 8003",               "merchant": "Amazon",    "affiliate": false, "url": "https://www.amazon.co.uk/s?k=OnGuard+Pitbull+8003" },
   "abus-bordo-granit-6500k": { "label": "Abus Bordo Granit 6500K",            "merchant": "Halfords",  "affiliate": false, "url": "https://www.halfords.com/" },
 
