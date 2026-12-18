@@ -73,6 +73,7 @@ h3 { font-size: 1.2rem; margin-top: 1.6em; }
 .notice p { margin: 0; }
 .pair { border: 1px solid var(--line); background: var(--bg-soft); border-radius: var(--radius); padding: 16px 20px; margin: 40px 0 0; }
 .pair p { margin: 0.3em 0; }
+.notice.disclosure { margin-top: 24px; }
 
 .prose table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 0.95rem; display: block; overflow-x: auto; }
 .prose th, .prose td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }

@@ -25,15 +25,6 @@ const updated = d.updated.toLocaleDateString('en-GB', { month: 'long', year: 'nu
     <h1>{d.title}</h1>
     <p class="meta">Last updated {updated}</p>
 
-    {isBest && (
-      <div class="notice">
-        <p>
-          <strong>Affiliate disclosure:</strong> we may earn a commission if you buy through links on this page,
-          at no extra cost to you. It never affects which products we recommend.{' '}
-          <a href="/affiliate-disclosure/">Read more</a>.
-        </p>
-      </div>
-    )}
     {d.financial && (
       <div class="notice">
         <p>
@@ -54,5 +45,13 @@ const updated = d.updated.toLocaleDateString('en-GB', { month: 'long', year: 'nu
         <p>Ready to buy? See our <a href={topic.best}>top picks for {topic.label.toLowerCase()}</a>.</p>
       )}
     </aside>
+
+    <div class="notice disclosure">
+      <p>
+        <strong>Affiliate disclosure:</strong> we may earn a commission if you buy through links on this site,
+        at no extra cost to you. It never affects which products we recommend.{' '}
+        <a href="/affiliate-disclosure/">Read more</a>.
+      </p>
+    </div>
   </article>
 </Base>
