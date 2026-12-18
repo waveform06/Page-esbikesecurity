@@ -28,6 +28,13 @@
 - [ ] **Home insurance limits:** check the typical single-item limits quoted (£1,000–£1,500) against current policies.
 - [ ] **"10% of the bike's value" rule:** keep it or remove it to suit your voice.
 
+## From the design review (docs/design/DESIGN-LOG.md)
+
+- [ ] Add a source link for each security rating (the product's Sold Secure listing or the maker's certificate page). The design panel asked for this, and only the site owner can verify the URLs.
+- [ ] Fill in the prices marked TBC. They stay visible as TBC until confirmed: the panel chose an honest gap over hiding the cells.
+- [ ] Confirm the Hiplok DXXL's rating. It sits outside the ranking under "Also worth a look" until then.
+- [ ] Review the reworded claims on the locks page (maker's claims attributed; BikeRadar and Cyclingnews named). Keep them attributed if you edit them.
+
 ## Nice to have later
 
 - [ ] Product photos from merchant affiliate feeds or press packs. Don't use images copied from other sites.

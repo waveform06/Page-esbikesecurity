@@ -11,18 +11,18 @@ A lock slows a thief down, and a tracker helps you get the bike back if the lock
 
 ## Quick picks
 
-| | Tracker | Type | Price* | Subscription | Best for |
+| | Tracker | Type | Price | Subscription | Best for |
 |---|---|---|---|---|---|
 | 1 | Knog Scout | Apple Find My + alarm | about £50 | None | Best overall (iPhone) |
 | 2 | Invoxia Bike Tracker | GPS, low-power network | about £149 | 3 years included | Android users / no subscription |
 | 3 | PowUnity BikeTrax | GPS + cellular, in the motor | about £168 | Yes | Best hidden e-bike tracker |
-| 4 | Bosch ConnectModule | GPS, built for Bosch | <span class="tbc">TBC</span> | Yes | Bosch Smart System bikes |
-| 5 | Invoxia GPS Tracker Pro Max | GPS + 4G LTE-M | <span class="tbc">TBC</span> | Yes | Live tracking |
-| 6 | BikeFinder Gen2 | Hidden GPS | <span class="tbc">TBC</span> | <span class="tbc">TBC</span> | Hiding inside the bike |
-| 7 | PAJ LED Bicycle Finder 4G | GPS in a rear light | <span class="tbc">TBC</span> | <span class="tbc">TBC</span> | Doesn't look like a tracker |
+| 4 | Bosch ConnectModule | GPS, built for Bosch | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | Yes | Bosch Smart System bikes |
+| 5 | Invoxia GPS Tracker Pro Max | GPS + 4G LTE-M | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | Yes | Live tracking |
+| 6 | BikeFinder Gen2 | Hidden GPS | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | Hiding inside the bike |
+| 7 | PAJ LED Bicycle Finder 4G | GPS in a rear light | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | Doesn't look like a tracker |
 | 8 | Apple AirTag + hidden mount | Find My | about £35 + mount | None | Cheapest |
 
-*Prices as seen in December 2026.
+Prices as seen in December 2026. TBC means to be confirmed.
 
 ## Bluetooth or GPS: what's the difference?
 
@@ -36,7 +36,7 @@ For more detail, read [how to choose a tracker](/how-to-choose/trackers-and-alar
 
 ### 1. Knog Scout: best overall
 
-- **Price:** about £50 · **Weight:** 25g · **Network:** Apple Find My
+- **Price:** about £50 · **Weight:** 25 g · **Network:** Apple Find My
 
 Cycling Weekly named this the best bike tracker overall. It bolts under the bottle cage, so it doesn't look like a tracker, and it sounds an 85dB alarm if someone moves the bike. It's charged by USB-C. The catch is that it only works with iPhone.
 
@@ -60,7 +60,7 @@ It fits inside the motor housing of compatible e-bikes and runs off the bike's b
 
 ### 4. Bosch ConnectModule: for Bosch Smart System
 
-- **Price:** <span class="tbc">TBC</span>
+- **Price:** <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span>
 
 Bosch's own tracker for its Smart System e-bikes (mostly 2022 models onwards). It won't work on older Bosch systems.
 
@@ -68,7 +68,7 @@ Bosch's own tracker for its Smart System e-bikes (mostly 2022 models onwards). I
 
 ### 5. Invoxia GPS Tracker Pro Max: best live tracking
 
-- **Price:** <span class="tbc">TBC</span> · **Network:** 4G LTE-M
+- **Price:** <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> · **Network:** 4G LTE-M
 
 It has a long battery life and tracks live over a mobile network. It's bigger than most bike accessories and needs a paid subscription.
 
@@ -76,7 +76,7 @@ It has a long battery life and tracks live over a mobile network. It's bigger th
 
 ### 6. BikeFinder Gen2: hidden inside the bike
 
-- **Price:** <span class="tbc">TBC</span>
+- **Price:** <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span>
 
 A GPS tracker that fits inside the handlebar or frame, out of sight.
 
@@ -84,7 +84,7 @@ A GPS tracker that fits inside the handlebar or frame, out of sight.
 
 ### 7. PAJ LED Bicycle Finder 4G: tracker built into a rear light
 
-- **Weight:** 142g · **Price:** <span class="tbc">TBC</span>
+- **Weight:** 142 g · **Price:** <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span>
 
 The tracker is built into a rear light, so thieves are unlikely to spot it. It's fairly heavy and is visible on the bike.
 

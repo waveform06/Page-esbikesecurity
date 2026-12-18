@@ -11,15 +11,15 @@ Security marking won't stop a determined thief on its own. It does two useful th
 
 ## Quick picks
 
-| | Kit | What you get | Price* | Best for |
+| | Kit | What you get | Price | Best for |
 |---|---|---|---|---|
 | 1 | BikeRegister Permanent Marking Kit | Visible etched ID + UV etch + warning label | about £20 | Best overall |
 | 2 | BikeRegister UV Covert Kit | Invisible microdots + UV etch + label | about £30 | Keeping the paintwork clean |
 | 3 | Datatag Cycle system | UV etch + Datadots + tamper-evident labels | about £30 | Possible insurance discount |
-| 4 | BikeRegister Membership Plus Kit | QR ID labels | <span class="tbc">TBC</span> | Cheapest kit |
+| 4 | BikeRegister Membership Plus Kit | QR ID labels | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | Cheapest kit |
 | 5 | BikeRegister free registration | Database entry only | Free | Everyone |
 
-*Prices as seen in December 2026.
+Prices as seen in December 2026. TBC means to be confirmed.
 
 ## The best kits
 
@@ -49,7 +49,7 @@ This includes a UV etch, Datadots and tamper-evident QR labels. The police can s
 
 ### 4. BikeRegister Membership Plus Kit: cheapest kit
 
-- **Price:** <span class="tbc">TBC</span>
+- **Price:** <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span>
 
 Tamper-resistant QR labels that link to your BikeRegister record, plus lifetime registration. It's a good starting point, but it doesn't mark the frame itself.
 

@@ -12,12 +12,12 @@ The cheapest policy isn't much use if the claim is turned down. When you choose 
 
 ## Step 1: Do you need specialist cover?
 
-**Home contents insurance**
-**Pros:** may already cover you; no extra policy to manage.
+**Home contents insurance**\
+**Pros:** may already cover you; no extra policy to manage.\
 **Cons:** single-item limits (often £1,000–£1,500); may only cover the bike at home; a claim can raise your home premium; the excess can wipe out the payout.
 
-**Specialist cycle insurance**
-**Pros:** covers the bike's full value; covers it away from home; can include accidental damage and cover for you as the rider; claims handled by people who know bikes.
+**Specialist cycle insurance**\
+**Pros:** covers the bike's full value; covers it away from home; can include accidental damage and cover for you as the rider; claims handled by people who know bikes.\
 **Cons:** an extra cost; strict lock and storage conditions.
 
 **Rule of thumb:** if your e-bike is worth more than your home policy's single-item limit, or you leave it locked up away from home, get a specialist quote.

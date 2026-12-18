@@ -13,28 +13,28 @@ Trackers don't stop theft, but they can scare thieves off, alert you quickly and
 
 ### Bluetooth, crowd-sourced (Apple Find My, Google Find My Device, Tile)
 
-**How it works:** nearby phones pick up the tag and report its location.
-**Pros:** cheap; no subscription; small; long battery life.
-**Cons:** works best in towns, and is weak in rural areas; locations can be delayed; thieves may get an anti-stalking alert that an unknown tag is travelling with them.
+**How it works:** nearby phones pick up the tag and report its location.\
+**Pros:** cheap; no subscription; small; long battery life.\
+**Cons:** works best in towns, and is weak in rural areas; locations can be delayed; thieves may get an anti-stalking alert that an unknown tag is travelling with them.\
 **Best for:** urban riders on a budget.
 
 ### GPS with its own SIM or network
 
-**How it works:** the tracker reports its own location over a mobile or low-power network.
-**Pros:** works anywhere with signal; motion alerts; location history; often geofencing (alerts when the bike leaves a set area).
-**Cons:** bigger; often needs a subscription; needs charging.
+**How it works:** the tracker reports its own location over a mobile or low-power network.\
+**Pros:** works anywhere with signal; motion alerts; location history; often geofencing (alerts when the bike leaves a set area).\
+**Cons:** bigger; often needs a subscription; needs charging.\
 **Best for:** high-value bikes, or rural and suburban riders.
 
 ### Built into the e-bike
 
-**How it works:** fitted inside the motor or frame and powered by the e-bike's battery.
-**Pros:** invisible; no separate charging.
-**Cons:** must be compatible with your bike's system; fitting is more involved; may need a dealer.
+**How it works:** fitted inside the motor or frame and powered by the e-bike's battery.\
+**Pros:** invisible; no separate charging.\
+**Cons:** must be compatible with your bike's system; fitting is more involved; may need a dealer.\
 **Best for:** expensive e-bikes from a supported brand (for example Bosch).
 
 ### Alarm, or alarm and tracker combined
 
-**Pros:** a loud alarm (80–90dB) can stop a theft in progress.
+**Pros:** a loud alarm (80–90dB) can stop a theft in progress.\
 **Cons:** false alarms if it's too sensitive; it only works while armed.
 
 ## Step 2: Key things to weigh up

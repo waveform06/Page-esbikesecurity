@@ -1,7 +1,8 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { TOPICS } from '../data/site';
+import Glyph from '../components/Glyph.astro';
+import { TOPICS, keepEnd } from '../data/site';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles');
@@ -14,17 +15,29 @@ const d = entry.data;
 const topic = TOPICS.find((t) => t.key === d.topic)!;
 const isBest = d.kind === 'best';
 const updated = d.updated.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+// Pages whose picks depend on Sold Secure ratings get the ratings key.
+const showKey = ['locks', 'second-locks', 'home-security'].includes(d.topic);
 ---
 <Base title={d.title} description={d.description}>
-  <article class="article">
-    <p class="crumbs">
-      <a href="/">Home</a>{' › '}
-      {isBest ? <a href="/best/">Best of</a> : <a href="/how-to-choose/">Buying guides</a>}{' › '}
-      {topic.label}
-    </p>
-    <h1>{d.title}</h1>
-    <p class="meta">Last updated {updated}</p>
+  <header class="topic-head" style={`--hue:${topic.hue}`}>
+    <div class="topic-head-inner">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true"> › </span>
+        {isBest ? <a href="/best/">Best of</a> : <a href="/how-to-choose/">Buying guides</a>}<span aria-hidden="true"> › </span>
+        <span>{topic.label}</span>
+      </nav>
+      <div class="topic-pair">
+        <Glyph kind="attack" name={topic.attackGlyph} size={52} />
+        <span class="arrow" aria-hidden="true">→</span>
+        <Glyph kind="fix" name={topic.fixGlyph} hue={topic.hue} size={52} />
+        <p class="topic-pair-text"><span class="num-sm" aria-hidden="true">{topic.n}</span> <span class="atk">{topic.attack}</span> {topic.verb} {keepEnd(topic.fix.charAt(0).toLowerCase() + topic.fix.slice(1)).replace(/^diamond/, 'Diamond')}</p>
+      </div>
+      <h1>{d.title}</h1>
+      <p class="meta">{isBest ? 'Top picks' : 'Buying guide'} · Last updated {updated}</p>
+    </div>
+  </header>
 
+  <article class="article">
     {d.financial && (
       <div class="notice">
         <p>
@@ -32,6 +45,17 @@ const updated = d.updated.toLocaleDateString('en-GB', { month: 'long', year: 'nu
           on insurance. Always read the policy documents before you buy.
         </p>
       </div>
+    )}
+
+    {showKey && (
+      <details class="key">
+        <summary>What the ratings mean</summary>
+        <ul>
+          <li><strong>Sold Secure</strong> is an independent UK test lab. It grades locks <strong>Bronze, Silver, Gold or Diamond</strong> by how long they resist attack with a set of tools. Diamond is the top grade, and many insurers ask for Gold or Diamond.</li>
+          <li><strong>Pedal Cycle</strong> and <strong>Powered Cycle</strong> are separate Sold Secure categories. Powered Cycle testing now covers e-bikes, so it is the stronger proof for an e-bike.</li>
+          <li><strong>ART</strong> is the Dutch equivalent, rated in stars. ART 4 is roughly level with the top Sold Secure grades.</li>
+        </ul>
+      </details>
     )}
 
     <div class="prose">
@@ -49,8 +73,8 @@ const updated = d.updated.toLocaleDateString('en-GB', { month: 'long', year: 'nu
     <div class="notice disclosure">
       <p>
         <strong>Affiliate disclosure:</strong> we may earn a commission if you buy through links on this site,
-        at no extra cost to you. It never affects which products we recommend.{' '}
-        <a href="/affiliate-disclosure/">Read more</a>.
+        at no extra cost to you. Nobody pays for a place on our lists.{' '}
+        <a href="/affiliate-disclosure/">How we make money</a>.
       </p>
     </div>
   </article>

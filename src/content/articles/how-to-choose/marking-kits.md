@@ -17,24 +17,24 @@ Record your frame number, take photos and register on a police-recognised databa
 
 ### Visible etched ID
 
-**Pros:** a strong deterrent; hard to remove without obvious damage; easy for police to read.
+**Pros:** a strong deterrent; hard to remove without obvious damage; easy for police to read.\
 **Cons:** permanently marks the paintwork.
 
 ### Covert marking (UV etch, microdots)
 
-**Pros:** invisible, so the looks are untouched; hundreds of microdots are hard to remove completely.
+**Pros:** invisible, so the looks are untouched; hundreds of microdots are hard to remove completely.\
 **Cons:** only visible under UV light or magnification, so you need a warning label to get the deterrent effect.
 
 ### Tamper-evident labels and QR codes
 
-**Pros:** instant deterrent; anyone can scan the code to check whether the bike's stolen.
+**Pros:** instant deterrent; anyone can scan the code to check whether the bike's stolen.\
 **Cons:** can be removed (leaving obvious damage); not enough on its own.
 
 ### Electronic tags (RFID transponders)
 
 Some kits include hidden tags that police scanners can read.
 
-**Pros:** hidden and hard to find.
+**Pros:** hidden and hard to find.\
 **Cons:** cost more; check the police in your area use compatible scanners.
 
 ## Step 3: Key things to check

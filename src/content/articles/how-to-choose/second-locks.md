@@ -23,40 +23,40 @@ Thieves usually carry one or two tools. A D-lock plus a chain means bolt cutters
 
 ### Frame lock (ring lock)
 
-**Pros:** permanently fitted and instant to use; immobilises the rear wheel; many take a plug-in chain.
+**Pros:** permanently fitted and instant to use; immobilises the rear wheel; many take a plug-in chain.\
 **Cons:** doesn't fix the bike to anything without the plug-in chain; fitting can be fiddly.
 
 **Check before buying:**
 
 - **Mounting:** does your frame have the mounting bosses frame locks bolt to? If not, you'll need a strap mount.
-- **Tyre width:** the lock's maximum tyre width must suit your tyres (e-bike tyres are often 50mm or wider).
+- **Tyre width:** the lock's maximum tyre width must suit your tyres (e-bike tyres are often 50 mm or wider).
 - **Clearance:** check there's room round the rear disc brake, mudguard, rack and, on hub-motor e-bikes, the motor and its cable. Some frame locks won't fit hub-motor bikes at all.
 - **Insurer acceptance:** look for an ART rating or wording that insurers accept.
 
 ### Plug-in chain or cable
 
-**Pros:** turns a frame lock into a proper "lock to a stand" setup; uses the same key.
-**Cons:** a cable can be cut in seconds; a chain is heavier.
+**Pros:** turns a frame lock into a proper "lock to a stand" setup; uses the same key.\
+**Cons:** a cable can be cut in seconds; a chain is heavier.\
 **Tip:** pick a chain over a cable wherever you can.
 
 ### Mini D-lock
 
-**Pros:** cheap and compact; good for a wheel.
+**Pros:** cheap and compact; good for a wheel.\
 **Cons:** small locking area; usually Silver or Gold rather than Diamond.
 
 ### Wearable or light chain
 
-**Pros:** easy to carry, worn round the waist; flexible.
+**Pros:** easy to carry, worn round the waist; flexible.\
 **Cons:** the light ones are lower rated.
 
 ### Light folding lock
 
-**Pros:** light, with a frame mount.
+**Pros:** light, with a frame mount.\
 **Cons:** lower security in the lightest versions.
 
 ### Cable lock
 
-**Pros:** very light and cheap.
+**Pros:** very light and cheap.\
 **Cons:** cut in seconds with hand tools. Only use one to tether a wheel or saddle, alongside a strong main lock.
 
 ## Step 4: Think about how long you stop for

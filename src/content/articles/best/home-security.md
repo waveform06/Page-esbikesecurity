@@ -11,18 +11,18 @@ A lot of bike theft happens at home, from garages, sheds and communal bike store
 
 ## Quick picks
 
-| | Product | Type | Rating | Price* | Best for |
+| | Product | Type | Rating | Price | Best for |
 |---|---|---|---|---|---|
 | 1 | Pragmasis Beefy Bridge | Bolt-down anchor | Powered Cycle Gold | about £60 | Best overall |
-| 2 | Squire Everest GA7 | Bolt-down anchor | Powered Cycle Gold | about £80 | Thick chains (up to 19mm) |
+| 2 | Squire Everest GA7 | Bolt-down anchor | Powered Cycle Gold | about £80 | Thick chains (up to 19 mm) |
 | 3 | Oxford AnchorForce | Bolt-down anchor | Sold Secure approved | about £50 | Multiple bikes |
-| 4 | Oxford Beast | Bolt-down anchor | <span class="tbc">TBC</span> | <span class="tbc">TBC</span> | Maximum security |
-| 5 | Abus WBA 100 Granit | Wall/floor anchor | Sold Secure Gold | <span class="tbc">TBC</span> | Wall mounting |
+| 4 | Oxford Beast | Bolt-down anchor | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | Pairs with the Oxford Beast chain |
+| 5 | Abus WBA 100 Granit | Wall/floor anchor | Sold Secure Gold | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | Wall mounting |
 | 6 | Oxford Anchor 10 | Bolt-down anchor | Pedal Cycle Silver | about £25 | Budget |
-| 7 | Kryptonite Fahgettaboudit Chain 1415 | Chain | Diamond | <span class="tbc">TBC</span> | Pairing with an anchor |
+| 7 | Kryptonite Fahgettaboudit Chain 1415 | Chain | Diamond | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | Pairing with an anchor |
 | 8 | Asgard Annexe Plus E | Steel shed | Insurance approved | about £915 | No garage |
 
-*Prices as seen in December 2026.
+Prices as seen in December 2026. TBC means to be confirmed.
 
 ## How we chose
 
@@ -42,7 +42,7 @@ A strong rating without a top-tier price, and enough clearance for thick chains.
 
 - **Rating:** Sold Secure Powered Cycle Gold · **Price:** about £80
 
-A chunky anchor from an established UK security brand, with a large eye that takes chains up to 19mm.
+A chunky anchor from an established UK security brand, with a large eye that takes chains up to 19 mm.
 
 [Check price →](/go/squire-everest-ga7/)
 
@@ -54,17 +54,17 @@ BikeRadar called it the burliest anchor it had tested. There's plenty of room to
 
 [Check price →](/go/oxford-anchorforce/)
 
-### 4. Oxford Beast ground anchor: maximum security
+### 4. Oxford Beast ground anchor: heavy-duty option
 
-- **Rating:** <span class="tbc">TBC</span> · **Price:** <span class="tbc">TBC</span>
+- **Rating:** <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> · **Price:** <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span>
 
-A heavy-duty anchor designed to pair with Oxford's Beast chain and lock. You'll need a 16mm masonry bit to fit it.
+A heavy-duty anchor designed to pair with Oxford's Beast chain and lock. You'll need a 16 mm masonry bit to fit it.
 
 [Check price →](/go/oxford-beast-anchor/)
 
 ### 5. Abus WBA 100 Granit: best wall anchor
 
-- **Rating:** Sold Secure Gold · **Price:** <span class="tbc">TBC</span>
+- **Rating:** Sold Secure Gold · **Price:** <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span>
 
 Fits a wall or a floor, which is useful where you can't drill into the floor.
 
@@ -82,7 +82,7 @@ Far better than no anchor, but aim for Gold if your e-bike is worth more than ab
 
 ### 7. Kryptonite New York Fahgettaboudit Chain 1415
 
-- **Rating:** Sold Secure Diamond · **Weight:** 6.9kg · **Length:** 150cm
+- **Rating:** Sold Secure Diamond · **Weight:** 6.9 kg · **Length:** 150 cm
 
 Too heavy to carry, but ideal for use at home. Make sure the chain links fit through the eye of your anchor.
 

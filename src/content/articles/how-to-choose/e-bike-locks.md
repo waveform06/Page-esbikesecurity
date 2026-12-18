@@ -21,7 +21,7 @@ Most e-bikes cost well over £1,000, so for most riders Diamond is the sensible 
 
 ## Step 2: Check your insurer's requirements first
 
-Read the security clause in your policy before you buy. Many UK insurers name a minimum Sold Secure grade (often Gold or Diamond for higher-value bikes) and expect the bike to be locked to something immovable. Using the wrong lock can void a theft claim.
+Read the security clause in your policy before you buy. Some UK insurers name a minimum Sold Secure grade (often Gold or Diamond for higher-value bikes) and expect the bike to be locked to something immovable. Using the wrong lock can void a theft claim.
 
 ## Step 3: Understand the ratings
 
@@ -34,26 +34,26 @@ Read the security clause in your policy before you buy. Many UK insurers name a 
 
 ### D-lock (U-lock)
 
-**Pros:** the best security for the weight; hard to lever open; the widest choice of Diamond-rated locks.
-**Cons:** rigid, so it may not reach round thick posts or trees; the small ones only fit slim stands.
+**Pros:** the best security for the weight; hard to lever open; the widest choice of Diamond-rated locks.\
+**Cons:** rigid, so it may not reach round thick posts or trees; the small ones only fit slim stands.\
 **Best for:** most commuters.
 
 ### Chain and padlock
 
-**Pros:** reaches round awkward objects; can secure a wheel and the frame together.
-**Cons:** heavy (Diamond chains often weigh 4–7kg); awkward to carry.
+**Pros:** reaches round awkward objects; can secure a wheel and the frame together.\
+**Cons:** heavy (Diamond chains often weigh 4–7 kg); awkward to carry.\
 **Best for:** home use with a ground anchor, or short rides with a wearable chain.
 
 ### Folding lock
 
-**Pros:** packs small; mounts neatly on the frame; reaches further than a D-lock.
-**Cons:** few go above Gold; the hinged joints are potential weak points.
+**Pros:** packs small; mounts neatly on the frame; reaches further than a D-lock.\
+**Cons:** few go above Gold; the hinged joints are potential weak points.\
 **Best for:** medium-risk areas, or as part of a two-lock setup.
 
 ### Frame lock and cable
 
-**Pros:** always on the bike; instant to use.
-**Cons:** doesn't attach the bike to anything by itself; cables cut in seconds.
+**Pros:** always on the bike; instant to use.\
+**Cons:** doesn't attach the bike to anything by itself; cables cut in seconds.\
 **Best for:** a second lock only. See our [second locks guide](/how-to-choose/second-locks/).
 
 ## Step 5: Match the size to your bike and where you park
@@ -64,7 +64,7 @@ Read the security clause in your policy before you buy. Many UK insurers name a 
 
 ## Step 6: Think about carrying it
 
-- **Weight:** Diamond locks usually weigh 1.3–2.5kg. Will you carry it every day?
+- **Weight:** Diamond locks usually weigh 1.3–2.5 kg. Will you carry it every day?
 - **Frame mount:** check one's included, and that it fits round your battery and bottle bosses.
 - **Bag or wearable:** some heavy locks have no mount at all.
 

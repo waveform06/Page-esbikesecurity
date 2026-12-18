@@ -1,4 +1,8 @@
 ---
+import '@fontsource/barlow/400.css';
+import '@fontsource/barlow/600.css';
+import '@fontsource/barlow-condensed/600.css';
+import '@fontsource/barlow-condensed/700.css';
 import '../styles/global.css';
 import { SITE, TOPICS } from '../data/site';
 
@@ -30,6 +34,8 @@ const year = new Date().getFullYear();
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content="en_GB" />
+    <meta property="og:image" content={new URL('/og.png', Astro.site)} />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -42,12 +48,12 @@ const year = new Date().getFullYear();
           </svg>
           <span>ebike<strong>security</strong>.co.uk</span>
         </a>
-        <nav aria-label="Main">
+        <nav aria-label="Main" class="nav-wrap">
           <ul class="nav">
             {TOPICS.map((t) => (
-              <li><a href={t.best} aria-current={Astro.url.pathname.startsWith(t.best) ? 'page' : undefined}>{t.label}</a></li>
+              <li style={`--hue:${t.hue}`}><a href={t.best} aria-current={Astro.url.pathname === t.best || Astro.url.pathname === t.guide ? 'page' : undefined}><span class="dot" aria-hidden="true"></span>{t.label}</a></li>
             ))}
-            <li><a href="/how-to-choose/">Buying guides</a></li>
+            <li><a href="/how-to-choose/" aria-current={Astro.url.pathname === '/how-to-choose/' ? 'page' : undefined}>Buying guides</a></li>
           </ul>
         </nav>
       </div>
@@ -63,18 +69,18 @@ const year = new Date().getFullYear();
           <p class="footer-brand">{SITE.name}</p>
           <p>{SITE.tagline}.</p>
           <p class="small">
-            We may earn a commission when you buy through links on this site, at no extra cost to you.
+            We may earn a commission when you buy through links on this site, at no extra cost to you.{' '}
             <a href="/affiliate-disclosure/">How we make money</a>.
           </p>
         </div>
-        <div>
-          <p class="footer-head">Best of</p>
-          <ul>{TOPICS.map((t) => <li><a href={t.best}>{t.label}</a></li>)}</ul>
-        </div>
-        <div>
-          <p class="footer-head">How to choose</p>
-          <ul>{TOPICS.map((t) => <li><a href={t.guide}>{t.label}</a></li>)}</ul>
-        </div>
+        <nav aria-labelledby="fh-best">
+          <p class="footer-head" id="fh-best">Best of</p>
+          <ul>{TOPICS.map((t) => <li><a href={t.best}>{t.label}<span class="sr"> (top picks)</span></a></li>)}</ul>
+        </nav>
+        <nav aria-labelledby="fh-guide">
+          <p class="footer-head" id="fh-guide">How to choose</p>
+          <ul>{TOPICS.map((t) => <li><a href={t.guide}>{t.label}<span class="sr"> (buying guide)</span></a></li>)}</ul>
+        </nav>
         <div>
           <p class="footer-head">About</p>
           <ul>

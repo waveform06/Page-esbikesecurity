@@ -17,8 +17,8 @@ Home insurance often gives an e-bike only limited cover. There's usually a singl
 | Laka | Monthly, capped; no excess | Collective model, pause or cancel any time | Not yet (waitlist) |
 | Bikmo | Annual or monthly | Theft and accidental-damage options; partner of Cycling UK and British Cycling | Not yet (waitlist) |
 | Cycleplan | Build your own cover | Underwritten by Aviva/Hiscox; bikes up to £30k | Yes, from about £2.93/month |
-| Yellow Jersey | <span class="tbc">TBC</span> | Long-standing specialist; Asgard shed discount | <span class="tbc">TBC</span> |
-| Cycleguard | <span class="tbc">TBC</span> | Evans Cycles' recommended insurer | <span class="tbc">TBC</span> |
+| Yellow Jersey | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | Long-standing specialist; Asgard shed discount | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> |
+| Cycleguard | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | Evans Cycles' recommended insurer | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> |
 
 ## The providers
 
@@ -70,8 +70,8 @@ Privately owned e-scooters can only be ridden legally on private land in the UK 
 
 ## FAQs
 
-**Is e-bike insurance a legal requirement?**
+**Is e-bike insurance a legal requirement?**\
 No, not for an EAPC-compliant e-bike. It is required for e-bikes classed as mopeds.
 
-**Will security marking or a tracker lower my premium?**
+**Will security marking or a tracker lower my premium?**\
 Sometimes. Some insurers offer discounts for registered or marked bikes, so ask when you get a quote.

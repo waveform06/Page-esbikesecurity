@@ -1,64 +1,91 @@
 ---
 import Base from '../layouts/Base.astro';
-import { SITE, TOPICS } from '../data/site';
+import HeroScene from '../components/HeroScene.astro';
+import Glyph from '../components/Glyph.astro';
+import { SITE, TOPICS, keepEnd } from '../data/site';
 ---
-<Base title={SITE.name} description="Independent UK advice on e-bike security: the best Sold Secure locks, ground anchors, GPS trackers, marking kits and e-bike insurance, plus how to choose.">
-  <section class="hero">
-    <div class="wrap">
-      <h1>Keep your e-bike where you left it</h1>
-      <p>
-        E-bikes are worth more than ordinary bikes, and organised thieves know it. We help UK riders build layered
-        security that actually works: the right lock, a solid anchor at home, a tracker, marking and insurance.
-      </p>
-      <a class="btn" href="/best/e-bike-locks/">See the best e-bike locks</a>
-      <a class="btn ghost" href="/how-to-choose/">Read the buying guides</a>
+<Base title={SITE.name} description="Independent UK advice on e-bike and e-scooter security: how thieves attack, and the locks, anchors, trackers, marking and insurance that answer each attack.">
+  <section class="hero" data-hero>
+    <div class="wrap hero-grid">
+      <div class="hero-words">
+        <h1>The common attacks on e‑bikes, and the answer to each</h1>
+        <p class="deck">How thieves take e-bikes and e-scooters, and the defence that answers each attack.</p>
+        <ol class="legend" aria-label="The six defences">
+          {TOPICS.map((t) => (
+            <li style={`--hue:${t.hue}`}>
+              <a href={t.best}>
+                <span class="num" aria-hidden="true">{t.n}</span>
+                <span class="leg-text">
+                  <span class="leg-name">{t.label}</span>
+                  <span class="leg-stops">{t.legend}</span>
+                </span>
+                <span class="chev" aria-hidden="true">›</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </div>
+      <div class="hero-art">
+        <HeroScene />
+      </div>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap">
-      <h2>Security, layer by layer</h2>
-      <div class="cards">
+      <h2>Attack, then answer</h2>
+      <p class="lede">Thieves use a handful of methods. Each one has a defence you can buy or set up, and the Sold Secure rating shows how well a lock resisted attack in independent testing.</p>
+      <ul class="pairs">
         {TOPICS.map((t) => (
-          <div class="card">
-            <h3>{t.label}</h3>
-            <p>{t.blurb}</p>
-            <div class="links">
-              <a href={t.best}>Top picks →</a>
-              <a href={t.guide}>How to choose →</a>
+          <li class={`pair-card pair-${t.key}`} style={`--hue:${t.hue}`}>
+            <div class="pair-signs">
+              <Glyph kind="attack" name={t.attackGlyph} size={t.key === 'locks' ? 104 : 64} />
+              <span class="arrow" aria-hidden="true">→</span>
+              <Glyph kind="fix" name={t.fixGlyph} hue={t.hue} size={t.key === 'locks' ? 104 : 64} />
             </div>
-          </div>
+            <p class="pair-kicker"><span class="num-sm" aria-hidden="true">{t.n}</span> {t.label}</p>
+            <h3><span class="atk">{t.attack}</span> <span class="vs">{t.verb}</span> {keepEnd(t.fix.charAt(0).toLowerCase() + t.fix.slice(1)).replace(/^diamond/, 'Diamond')}</h3>
+            <p class="pair-blurb">{t.blurb}</p>
+            <div class="pair-links">
+              <a href={t.best}>Top picks<span class="sr"> for {t.label.toLowerCase()}</span></a>
+              <a href={t.guide}>How to choose<span class="sr"> {t.label.toLowerCase()}</span></a>
+            </div>
+          </li>
         ))}
-      </div>
+      </ul>
     </div>
   </section>
 
-  <section class="band">
+  <section class="band-night">
     <div class="wrap">
-      <h2 style="margin-top:0">The five-minute e-bike security plan</h2>
-      <ol class="steps">
-        <li><strong>Lock it properly.</strong> A Sold Secure Diamond lock through the frame and onto something that can't move.</li>
-        <li><strong>Add a second lock.</strong> A different type, so thieves need two tools and twice the time.</li>
-        <li><strong>Secure it at home.</strong> A ground or wall anchor fixed into solid concrete or masonry.</li>
-        <li><strong>Make it traceable.</strong> A hidden tracker plus police-recognised marking and registration.</li>
-        <li><strong>Insure it.</strong> Specialist cover, and check the policy's lock and storage rules.</li>
+      <h2>The five-minute plan</h2>
+      <ol class="route">
+        <li><span class="stop" aria-hidden="true"></span><strong>Lock it properly.</strong> A Sold Secure Diamond lock through the frame and onto something that can't move.</li>
+        <li><span class="stop" aria-hidden="true"></span><strong>Add a second lock.</strong> A different type, so a thief needs two tools and more time.</li>
+        <li><span class="stop" aria-hidden="true"></span><strong>Secure it at home.</strong> A ground or wall anchor fixed into solid concrete or masonry.</li>
+        <li><span class="stop" aria-hidden="true"></span><strong>Make it traceable.</strong> A hidden tracker, plus police-recognised marking and registration.</li>
+        <li><span class="stop" aria-hidden="true"></span><strong>Insure it.</strong> Specialist cover, after checking the policy's lock and storage rules.</li>
       </ol>
     </div>
   </section>
 
   <section class="section">
-    <div class="wrap">
-      <h2>Riding an e-scooter?</h2>
-      <p>
-        Most of the advice on this site applies to e-scooters too. Look out for the e-scooter notes on each page. Bear in
-        mind that privately owned e-scooters can currently only be ridden legally on private land in the UK.
-      </p>
-      <h2>How we choose products</h2>
-      <p>
-        We shortlist products using independent ratings, mainly <a href="https://soldsecure.com/" rel="noopener" target="_blank">Sold Secure</a>,
-        the UK standard insurers look for, and published lab tests. We don't accept payment for placement.
-        We may earn a commission if you buy through our links. <a href="/affiliate-disclosure/">Here's how that works</a>.
-      </p>
+    <div class="wrap two-col">
+      <div>
+        <h2>Riding an e-scooter?</h2>
+        <p>
+          Most of this advice applies to e-scooters too, and every page has a note on scooters. In the UK, privately owned
+          e-scooters can currently only be ridden legally on private land.
+        </p>
+      </div>
+      <div>
+        <h2>How we choose products</h2>
+        <p>
+          We shortlist products using independent ratings, mainly <a href="https://soldsecure.com/">Sold Secure</a>,
+          the UK standard insurers look for, and published lab tests. We don't run our own lab tests, and nobody pays
+          for a place on our lists.
+        </p>
+      </div>
     </div>
   </section>
 </Base>
