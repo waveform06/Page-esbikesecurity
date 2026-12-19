@@ -70,13 +70,13 @@ p { margin: 0 0 1em; }
 .hero-art { grid-area: art; align-self: center; }
 .scene { display: block; width: 100%; height: auto; border-radius: 10px; }
 .legend { grid-area: legend; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.legend a { display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 6px 10px 6px 6px; border-radius: var(--radius); background: var(--night-2); text-decoration: none; color: var(--on-night); border: 2px solid transparent; }
+.legend a { height: 100%; display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 6px 10px 6px 6px; border-radius: var(--radius); background: var(--night-2); text-decoration: none; color: var(--on-night); border: 2px solid transparent; }
 @media (hover: hover) and (pointer: fine) { .legend a:hover { border-color: var(--hue); } }
 .num { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--hue); color: #fff; font-family: var(--head); font-weight: 700; font-size: 1.35rem; box-shadow: 0 0 0 3px var(--paper); }
 .leg-text { display: flex; flex-direction: column; line-height: 1.15; flex: 1; }
 .chev { font-family: var(--head); font-weight: 700; font-size: 1.6rem; color: var(--on-night); line-height: 1; padding-right: 4px; }
 .leg-name { font-family: var(--head); font-weight: 700; font-size: 1.12rem; }
-.leg-stops { color: var(--on-night-muted); font-size: 0.85rem; }
+.leg-stops { color: var(--on-night-muted); font-size: 0.85rem; text-wrap: balance; }
 
 /* ---------- Attack → fix pairs ---------- */
 .section { padding: 12px 0 40px; }
@@ -179,7 +179,8 @@ p { margin: 0 0 1em; }
   .pairs { grid-template-columns: minmax(0, 1fr); }
   .pair-locks, .pair-insurance { grid-column: auto; }
   .pair-locks { margin: 0 -20px; border-radius: 0; padding: 24px 20px; }
-  .pair-insurance { display: flex; border-left: 0; border-top: 6px solid var(--hue); }
+  .pair-insurance { display: flex; border: 0; border-left: 8px solid var(--hue); border-radius: 0; margin: 0 -20px; padding: 24px 20px 24px 12px; box-shadow: none; }
+  .pair-insurance .pair-signs { justify-content: flex-start; }
   .route { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .route::before { left: 17px; right: auto; top: 18px; bottom: 18px; width: 8px; height: auto; }
   .route li { padding: 6px 0 0 60px; }

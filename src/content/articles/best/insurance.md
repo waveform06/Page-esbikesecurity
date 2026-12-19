@@ -20,6 +20,8 @@ Home insurance often gives an e-bike only limited cover. There's usually a singl
 | Yellow Jersey | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | Long-standing specialist; Asgard shed discount | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> |
 | Cycleguard | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> | Evans Cycles' recommended insurer | <span class="tbc">TBC<span class="sr"> (to be confirmed)</span></span> |
 
+TBC means to be confirmed.
+
 ## The providers
 
 ### Laka

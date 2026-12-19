@@ -92,5 +92,6 @@ const year = new Date().getFullYear();
       </div>
       <div class="wrap small copyright">© {year} {SITE.name}. Information only, not financial advice.</div>
     </footer>
+    <script is:inline id="nav-scroll">(()=>{const w=document.querySelector('.nav-wrap'),c=w&&w.querySelector('[aria-current]');if(c&&w.scrollWidth>w.clientWidth){const l=c.offsetLeft-(w.clientWidth-c.offsetWidth)/2;if(l>0)w.scrollLeft=l;}})();</script>
   </body>
 </html>

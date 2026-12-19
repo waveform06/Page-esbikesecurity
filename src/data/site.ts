@@ -80,7 +80,7 @@ export const TOPICS = [
     n: 5,
     label: 'Marking kits',
     hue: '#B54FD0',
-    blurb: 'Police-recognised marking and registration, so a stolen bike is hard to sell and easy to return.',
+    blurb: 'Police-recognised marking and registration, so a stolen bike is harder to sell, and police can return it if they recover it.',
     attack: 'Sold on',
     attackGlyph: 'tag',
     fix: 'Registered marking',

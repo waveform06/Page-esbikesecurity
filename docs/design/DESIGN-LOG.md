@@ -409,3 +409,37 @@ The panel kept finding problems in the evidence, not in the design: the line-len
 2. Astro's content cache (.astro, node_modules/.astro) can leave a rehype-plugin change with no effect. Clear the cache before measuring.
 3. Do not estimate line length from `ch`: Barlow's `ch` runs wide. Count rendered lines.
 4. A viewBox crop must be checked against every text element's extent (M12 clipped "STREET").
+
+### Panel, WHOLE, round R4 (artifact: commit 23bf55d; evidence /home/claude/dada-work/R4/evidence.md)
+Reports: /home/claude/dada-work/panel/R4/ (8 of 8 filed). This round replaces the incomplete R3.
+| Critic | Anchor used | Observed in the work | Verdict | Requested change |
+|---|---|---|---|---|
+| Critic: Provocateur (Debord) | The Society of the Spectacle | R2 F1-F6 resolved in dist; home marking blurb "hard to sell and easy to return" contradicts the marking page | OBJECT | "harder to sell, and police can return it if they recover it" |
+| Critic: Provocateur (Shklovsky) | Art as Technique | Locks full-bleed breaks the phone stack; Insurance still a framed card on phones; plan stepper still automatic | PASS | Insurance as a band on phones; plan on the bike later |
+| Critic: Inclusion (Holmes) | Mismatch | TBC read aloud everywhere; visible gloss on 5 of 6 pages, missing on insurance | PASS | Gloss under the insurance table |
+| Critic: Inclusion (Mace) | The Principles of Universal Design | 182 tab stops per mode and width, all ringed and unobscured; skip link 51px; reduced motion honoured | PASS | none |
+| Critic: Evidence (Cairo) | How Charts Lie | Figures reproduce; STREET whole; price notes true | PASS | Say whether line ends are trimmed |
+| Critic: Usability (Krug) | Don't Make Me Think | Five-second, probe and trunk tests pass; current nav chip off-screen on phones for sections 4-6 | PASS | Scroll the current chip into view |
+| Critic: Craft (Bringhurst) | The Elements of Typographic Style | Measure 59-75; STREET whole; desktop legend captions rag ("never" alone) | PASS | text-wrap: balance |
+| Critic: Perception (Johnson) | Designing with the Mind in Mind | "Diamond-rated" whole; legend heights equal to 414, unequal 421-900 | PASS | Stretch tiles at every width |
+
+#### Resolutions, round R4
+| Finding | Resolution |
+|---|---|
+| Debord F7: "marking blurb promises a return" | ADAPT (M13): "harder to sell, and police can return it if they recover it" |
+| Shklovsky F2: "Insurance a card on phones" | ADAPT (M13): left-rule band, no frame, left-aligned signs |
+| Holmes F3: "no gloss on insurance" | ADAPT (M13): "TBC means to be confirmed." under the table |
+| Krug F4: "current chip off-screen" | ADAPT (M13): 1-line inline script centres the current chip on load (no effect if the row fits); measured in view at 375 and 430 |
+| Bringhurst F4: "lumpy legend captions" | ADAPT (M13): text-wrap: balance on captions |
+| Johnson F3: "unequal tiles 421-900" | ADAPT (M13): height: 100% in the base rule; measured equal per row at 375, 430, 800, 1280 |
+| Cairo F4: "trimmed or untrimmed" | ADAPT: evidence states untrimmed |
+| Debord F8, F9; Shklovsky F3 | Accepted as noted / remains DEFERRED |
+
+## Move M13: R4 finish  (KEEP-THE-RULE)
+Depends on: M9, M11
+Anchors: Signage and Wayfinding Design (Chris Calori) | Rule WCAG 2.2 Contrast and Perceivability (W3C) | Stance Make It Bigger (Paula Scher)
+Intent: close the R4 copy contradiction and the finish notes; make the phone page bracket the four cards between two bands (first and last line of defence).
+Alternatives rejected: server-side nav ordering per section (reorders the nav, breaking the fixed sequence 1-6).
+Consequence: one inline script (about 200 bytes) is the site's only JavaScript; without it the page still works.
+Frontier effect: none.
+Re-measured: mobile floor 30/30 clean; WebKit 95/95 and Android 80/80 device checks clean.
