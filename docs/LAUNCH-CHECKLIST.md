@@ -40,3 +40,9 @@
 - [ ] Product photos from merchant affiliate feeds or press packs. Don't use images copied from other sites.
 - [ ] A separate e-scooter section once UK law changes.
 - [ ] Analytics (consent-free options such as Plausible or Cloudflare Web Analytics avoid a cookie banner).
+
+## From the final design review (R5)
+- [ ] Home security: say who calls the Asgard Annexe Plus E "insurance approved" (or add "maker's claim").
+- [ ] Home security: give the Oxford AnchorForce's Sold Secure grade, or write "grade TBC".
+- [ ] Link the BikeRadar quote (home security) and the Cycling Weekly quote (trackers) to the reviews they come from.
+- [ ] Optional wording: insurance legend "can pay out if never recovered"; About page "making e-bikes harder to steal".

@@ -443,3 +443,39 @@ Alternatives rejected: server-side nav ordering per section (reorders the nav, b
 Consequence: one inline script (about 200 bytes) is the site's only JavaScript; without it the page still works.
 Frontier effect: none.
 Re-measured: mobile floor 30/30 clean; WebKit 95/95 and Android 80/80 device checks clean.
+
+### Panel, WHOLE, round R5 (artifact: commit 270e9f9; evidence /home/claude/dada-work/R5/evidence.md)
+Reports: /home/claude/dada-work/panel/R5/ (8 of 8 filed).
+| Critic | Anchor used | Observed in the work | Verdict | Requested change |
+|---|---|---|---|---|
+| Critic: Provocateur (Debord) | The Society of the Spectacle | R4 F7 resolved; no self-contradiction left; three unlabelled or unlinked attributions (Asgard "insurance approved", AnchorForce grade, BikeRadar/Cycling Weekly unlinked) | PASS | Label, grade, link (optional) |
+| Critic: Provocateur (Shklovsky) | Art as Technique | Insurance band on phones mirrors Locks; four cards held between two bands | PASS | Plan on the bike (deferred) |
+| Critic: Inclusion (Holmes) | Mismatch | TBC gloss on all 6 pages; nav script moves no focus, works without JS | PASS | none |
+| Critic: Inclusion (Mace) | The Principles of Universal Design | 216 stops per mode and width, all ringed; skip link first; no focus moved by script | PASS | Optional scroll-padding on the chip row |
+| Critic: Evidence (Cairo) | How Charts Lie | New figures reproduce exactly; marking claim conditional and true | PASS | Optional: "can pay out if never recovered" |
+| Critic: Usability (Krug) | Don't Make Me Think | Current chip in view 360-430; five-second, probe, trunk pass | PASS | Optional 8px inset |
+| Critic: Craft (Bringhurst) | The Elements of Typographic Style | Balanced captions; measure max 74/73 | PASS | Optional wider legend at 1280 |
+| Critic: Perception (Johnson) | Designing with the Mind in Mind | Rows equal at 15 widths; captions one word a line at 901-1000px | PASS | Optional layout for 901-1023px |
+
+#### Resolutions, round R5
+Every seat passed; no change was made after the round, so the judged build is the shipped build. The optional requests are carried forward as owner or follow-up items:
+| Finding | Resolution |
+|---|---|
+| Debord F2-F4: attributions to label, grade or link | CARRIED FORWARD to docs/LAUNCH-CHECKLIST.md (needs the owner to confirm sources) |
+| Cairo F5: insurance caption wording | CARRIED FORWARD (follow-up) |
+| Johnson F3, Bringhurst F2: legend width at 901-1280px | CARRIED FORWARD (follow-up) |
+| Mace F3, Krug F6: chip row scroll padding and inset | CARRIED FORWARD (follow-up) |
+
+## Stop conditions (final)
+- S1: not met. One item stays DEFERRED (Shklovsky: plan stops on the drawn bike).
+- S2: MET in R5. All eight seats passed in one WHOLE round.
+- S3: not met. R5 is one quiet round; R4 had an objection.
+- S4: MET (M12, measured).
+- S5: MET.
+The run ends on S2. R3 was incomplete (usage limit) and was superseded by the full rounds R4 and R5.
+
+## Step 2g (final build, commit 270e9f9)
+- Mobile floor: 30/30 clean. Device tests: WebKit 2.52.6 95/95, Chrome 158 Android mode 80/80, 0 problems.
+- Home first screen: 1280x800 scene 183-565, legend 410-666; 375x812 scene 314-507, legend 519-757.
+- Measure on /best/e-bike-locks/ at 1280: 24 full lines, max 74, mean 65.0 (untrimmed).
+- Contrast figures unchanged since R1 (no colour edits).
