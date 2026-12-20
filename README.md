@@ -61,3 +61,7 @@ Mark unconfirmed prices or ratings as `<span class="tbc">TBC</span>`. Find any l
 Any static host works. Build command: `npm run build`. Output directory: `dist`. The site URL is set to `https://ebikesecurity.co.uk` in `astro.config.mjs`, which is used for canonical links and the sitemap.
 
 See `docs/LAUNCH-CHECKLIST.md` before going live.
+
+## Node version
+
+The site needs Node 22.23.4 or newer (Astro's minimum). `.nvmrc` and `.node-version` pin 22.23.5, which is what it was built and tested with. Most hosts read one of these files. If yours doesn't, set Node to 22.23.5 (or the newest 22.x or 24.x) in its build settings, or set the environment variable `NODE_VERSION=22.23.5`.
