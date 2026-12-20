@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { unified } from '@astrojs/markdown-remark';
 import rehypeAffiliateLinks from './src/plugins/rehype-affiliate-links.mjs';
 
 export default defineConfig({
@@ -13,6 +14,6 @@ export default defineConfig({
     }),
   ],
   markdown: {
-    rehypePlugins: [rehypeAffiliateLinks],
+    processor: unified({ rehypePlugins: [rehypeAffiliateLinks] }),
   },
 });
