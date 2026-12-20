@@ -65,3 +65,9 @@ See `docs/LAUNCH-CHECKLIST.md` before going live.
 ## Node version
 
 The site needs Node 22.23.4 or newer (Astro's minimum). `.nvmrc` and `.node-version` pin 22.23.5, which is what it was built and tested with. Most hosts read one of these files. If yours doesn't, set Node to 22.23.5 (or the newest 22.x or 24.x) in its build settings, or set the environment variable `NODE_VERSION=22.23.5`.
+
+## Hosting that runs `npm start`
+
+Some hosts expect a Node server rather than static files. For those, `npm run build` then `npm start` runs `server.mjs`, a small dependency-free server that serves `dist/` on `$PORT`. It handles trailing-slash redirects (`/about` → `/about/`), the 404 page, long caching for `/_astro/` files, basic security headers and a `/healthz` check.
+
+On a static host (Netlify, Cloudflare Pages and similar) you don't need it: set the build command to `npm run build` and the output folder to `dist`.
